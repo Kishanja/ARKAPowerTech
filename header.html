@@ -1,0 +1,572 @@
+<!-- ============================================
+     ARKA Power TECH - Premium Header Component
+     Fully Working Professional Navigation with Sticky Header
+     Version: 3.0 | With Professional Solar Logo
+     ============================================ -->
+
+<header class="arka-header">
+    <div class="header-container">
+        <nav class="header-nav">
+            <!-- Professional Logo -->
+            <div class="header-logo">
+                <a href="index.html" class="logo-link">
+                    <div class="logo-symbol">
+                        <div class="sun-rays">
+                            <div class="ray"></div>
+                            <div class="ray"></div>
+                            <div class="ray"></div>
+                            <div class="ray"></div>
+                            <div class="ray"></div>
+                            <div class="ray"></div>
+                            <div class="ray"></div>
+                            <div class="ray"></div>
+                        </div>
+                        <div class="solar-panel-grid">
+                            <div class="grid-cell"></div>
+                            <div class="grid-cell"></div>
+                            <div class="grid-cell"></div>
+                            <div class="grid-cell"></div>
+                        </div>
+                    </div>
+                    <div class="logo-text">
+                        <h1>ARKA<span>Power TECH</span></h1>
+                        <p>Clean Energy Solutions</p>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Desktop Navigation -->
+            <ul class="header-menu" id="headerMenu">
+                <li><a href="index.html" class="nav-link" data-page="index">Home</a></li>
+                <li><a href="about.html" class="nav-link" data-page="about">About</a></li>
+                <li><a href="services.html" class="nav-link" data-page="services">Services</a></li>
+                <li><a href="projects.html" class="nav-link" data-page="projects">Projects</a></li>
+                <li><a href="franchise.html" class="nav-link" data-page="franchise">Franchise</a></li>
+                <li><a href="contact.html" class="nav-link" data-page="contact">Contact</a></li>
+            </ul>
+
+            <!-- Header Actions -->
+            <div class="header-actions">
+                <a href="contact.html" class="header-quote-btn">
+                    <i class="fas fa-solar-panel"></i> <span>Get Quote</span>
+                </a>
+                <button class="header-toggle" id="headerToggle" aria-label="Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<style>
+    /* ============================================
+       ARKA Power TECH - Premium Header Styles
+       Professional Sticky Navigation | Complete
+       ============================================ */
+
+    /* Header Variables */
+    :root {
+        --header-bg: rgba(255, 255, 255, 0.98);
+        --header-bg-solid: #ffffff;
+        --header-shadow: 0 2px 20px rgba(0, 0, 0, 0.05);
+        --header-shadow-scroll: 0 4px 25px rgba(0, 0, 0, 0.1);
+        --header-border: #e2e8e6;
+        --header-primary: #264653;
+        --header-accent: #f4a261;
+        --header-hover: #2a9d8f;
+        --header-text-light: #5e7c70;
+        --logo-gradient-start: #2a9d8f;
+        --logo-gradient-end: #f4a261;
+    }
+
+    /* Reset & Base */
+    .arka-header * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    /* Header Container */
+    .arka-header {
+        position: sticky;
+        top: 0;
+        left: 0;
+        right: 0;
+        width: 100%;
+        background: var(--header-bg);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        box-shadow: var(--header-shadow);
+        z-index: 1000;
+        transition: all 0.3s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+        border-bottom: 1px solid var(--header-border);
+    }
+
+    /* Header Scrolled Effect */
+    .arka-header.scrolled {
+        background: var(--header-bg-solid);
+        backdrop-filter: blur(0);
+        box-shadow: var(--header-shadow-scroll);
+        border-bottom-color: rgba(244, 162, 97, 0.2);
+    }
+
+    .header-container {
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 0 24px;
+        width: 100%;
+    }
+
+    .header-nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 12px 0;
+        gap: 30px;
+        min-height: 80px;
+    }
+
+    /* ============================================
+       Professional Logo Styles
+       ============================================ */
+
+    .logo-link {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        text-decoration: none;
+    }
+
+    /* Logo Symbol */
+    .logo-symbol {
+        position: relative;
+        width: 48px;
+        height: 48px;
+        background: linear-gradient(135deg, var(--logo-gradient-start), var(--logo-gradient-end));
+        border-radius: 14px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 4px 15px rgba(42, 157, 143, 0.3);
+        transition: all 0.3s ease;
+        overflow: hidden;
+    }
+
+    .logo-link:hover .logo-symbol {
+        transform: scale(1.05);
+        box-shadow: 0 6px 20px rgba(244, 162, 97, 0.4);
+    }
+
+    /* Sun Rays Animation */
+    .sun-rays {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        animation: rotateSlow 12s linear infinite;
+    }
+
+    .ray {
+        position: absolute;
+        width: 2px;
+        height: 10px;
+        background: rgba(255, 255, 255, 0.7);
+        border-radius: 2px;
+        left: 50%;
+        top: 4px;
+        transform-origin: center 20px;
+    }
+
+    .ray:nth-child(1) { transform: rotate(0deg); }
+    .ray:nth-child(2) { transform: rotate(45deg); }
+    .ray:nth-child(3) { transform: rotate(90deg); }
+    .ray:nth-child(4) { transform: rotate(135deg); }
+    .ray:nth-child(5) { transform: rotate(180deg); }
+    .ray:nth-child(6) { transform: rotate(225deg); }
+    .ray:nth-child(7) { transform: rotate(270deg); }
+    .ray:nth-child(8) { transform: rotate(315deg); }
+
+    /* Solar Panel Grid */
+    .solar-panel-grid {
+        width: 28px;
+        height: 28px;
+        background: rgba(0, 0, 0, 0.2);
+        border-radius: 6px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        gap: 2px;
+        padding: 2px;
+        z-index: 2;
+        backdrop-filter: blur(2px);
+    }
+
+    .grid-cell {
+        background: rgba(255, 255, 255, 0.95);
+        border-radius: 3px;
+        transition: all 0.3s ease;
+    }
+
+    .logo-link:hover .grid-cell {
+        background: rgba(255, 255, 255, 1);
+        box-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+    }
+
+    /* Logo Text */
+    .logo-text {
+        line-height: 1.2;
+    }
+
+    .logo-text h1 {
+        font-size: 1.5rem;
+        font-weight: 800;
+        margin: 0;
+        background: linear-gradient(135deg, var(--header-primary), var(--logo-gradient-start));
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        letter-spacing: -0.5px;
+        transition: all 0.3s ease;
+    }
+
+    .logo-text h1 span {
+        background: linear-gradient(135deg, var(--header-accent), var(--logo-gradient-end));
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+    }
+
+    .logo-text p {
+        font-size: 0.65rem;
+        color: var(--header-text-light);
+        margin: 0;
+        letter-spacing: 1px;
+        font-weight: 500;
+        text-transform: uppercase;
+    }
+
+    .logo-link:hover .logo-text h1 {
+        background: linear-gradient(135deg, var(--logo-gradient-start), var(--header-accent));
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+    }
+
+    @keyframes rotateSlow {
+        from {
+            transform: rotate(0deg);
+        }
+        to {
+            transform: rotate(360deg);
+        }
+    }
+
+    /* Desktop Menu */
+    .header-menu {
+        display: flex;
+        list-style: none;
+        gap: 32px;
+        margin: 0;
+        padding: 0;
+        flex: 1;
+        justify-content: center;
+    }
+
+    .header-menu li {
+        margin: 0;
+        padding: 0;
+    }
+
+    .nav-link {
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.95rem;
+        color: var(--header-primary);
+        transition: all 0.3s ease;
+        position: relative;
+        padding: 8px 0;
+        display: inline-block;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+    }
+
+    /* Active Link Indicator */
+    .nav-link.active {
+        color: var(--header-accent);
+    }
+
+    .nav-link.active::after {
+        width: 100%;
+    }
+
+    /* Hover Effect */
+    .nav-link::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 0;
+        height: 2px;
+        background: linear-gradient(90deg, var(--header-accent), var(--header-hover));
+        transition: width 0.3s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+    }
+
+    .nav-link:hover::after {
+        width: 100%;
+    }
+
+    .nav-link:hover {
+        color: var(--header-accent);
+    }
+
+    /* Header Actions */
+    .header-actions {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        flex-shrink: 0;
+    }
+
+    .header-quote-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: linear-gradient(135deg, var(--header-hover), var(--header-accent));
+        color: white;
+        padding: 10px 24px;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.9rem;
+        transition: all 0.3s ease;
+        box-shadow: 0 2px 10px rgba(42, 157, 143, 0.3);
+        border: none;
+        cursor: pointer;
+        white-space: nowrap;
+    }
+
+    .header-quote-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 5px 20px rgba(244, 162, 97, 0.4);
+    }
+
+    .header-quote-btn:active {
+        transform: translateY(0);
+    }
+
+    .header-quote-btn i {
+        font-size: 0.9rem;
+    }
+
+    /* Mobile Toggle Button */
+    .header-toggle {
+        display: none;
+        background: none;
+        border: none;
+        font-size: 1.5rem;
+        cursor: pointer;
+        color: var(--header-primary);
+        transition: all 0.3s ease;
+        width: 44px;
+        height: 44px;
+        align-items: center;
+        justify-content: center;
+        border-radius: 12px;
+        flex-shrink: 0;
+    }
+
+    .header-toggle:hover {
+        background: rgba(0, 0, 0, 0.05);
+        color: var(--header-accent);
+    }
+
+    .header-toggle:active {
+        transform: scale(0.95);
+    }
+
+    /* Mobile Menu Overlay */
+    .header-overlay {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.5);
+        z-index: 998;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+
+    .header-overlay.active {
+        display: block;
+        opacity: 1;
+    }
+
+    /* Mobile Menu Styles */
+    @media (max-width: 968px) {
+        .header-container {
+            padding: 0 20px;
+        }
+
+        .header-nav {
+            padding: 10px 0;
+            min-height: 70px;
+        }
+
+        .header-toggle {
+            display: flex;
+        }
+
+        .header-menu {
+            position: fixed;
+            top: 0;
+            left: -100%;
+            width: 85%;
+            max-width: 320px;
+            height: 100vh;
+            background: var(--header-bg-solid);
+            flex-direction: column;
+            align-items: flex-start;
+            justify-content: flex-start;
+            padding: 80px 24px 40px;
+            gap: 20px;
+            transition: left 0.3s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            z-index: 999;
+            margin: 0;
+            overflow-y: auto;
+        }
+
+        .header-menu.active {
+            left: 0;
+        }
+
+        .header-menu li {
+            width: 100%;
+        }
+
+        .nav-link {
+            font-size: 1.1rem;
+            padding: 12px 0;
+            display: block;
+            width: 100%;
+            text-align: left;
+            border-bottom: 1px solid var(--header-border);
+        }
+
+        .nav-link::after {
+            display: none;
+        }
+
+        .nav-link:hover {
+            padding-left: 10px;
+            color: var(--header-accent);
+        }
+
+        .nav-link.active {
+            color: var(--header-accent);
+            border-left: 3px solid var(--header-accent);
+            padding-left: 12px;
+        }
+
+        .header-actions {
+            gap: 12px;
+        }
+
+        .header-quote-btn {
+            padding: 8px 18px;
+            font-size: 0.85rem;
+        }
+    }
+
+    /* Small Mobile */
+    @media (max-width: 480px) {
+        .header-container {
+            padding: 0 16px;
+        }
+
+        .logo-symbol {
+            width: 40px;
+            height: 40px;
+        }
+
+        .solar-panel-grid {
+            width: 22px;
+            height: 22px;
+        }
+
+        .ray {
+            width: 1.5px;
+            height: 8px;
+            transform-origin: center 16px;
+        }
+
+        .logo-text h1 {
+            font-size: 1.2rem;
+        }
+
+        .logo-text p {
+            font-size: 0.55rem;
+        }
+
+        .header-quote-btn span {
+            display: none;
+        }
+
+        .header-quote-btn {
+            padding: 10px 14px;
+        }
+
+        .header-quote-btn i {
+            font-size: 1rem;
+            margin: 0;
+        }
+
+        .header-menu {
+            width: 100%;
+            max-width: 100%;
+            padding: 70px 20px 30px;
+        }
+    }
+
+    /* Tablet Styles */
+    @media (min-width: 769px) and (max-width: 1024px) {
+        .header-menu {
+            gap: 24px;
+        }
+        
+        .nav-link {
+            font-size: 0.9rem;
+        }
+        
+        .header-quote-btn {
+            padding: 8px 20px;
+        }
+    }
+
+    /* Animation for Menu Items */
+    @keyframes slideIn {
+        from {
+            opacity: 0;
+            transform: translateX(-30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+
+    .header-menu.active .nav-link {
+        animation: slideIn 0.3s ease forwards;
+        opacity: 0;
+        animation-fill-mode: forwards;
+    }
+
+    .header-menu.active .nav-link:nth-child(1) { animation-delay: 0.05s; }
+    .header-menu.active .nav-link:nth-child(2) { animation-delay: 0.1s; }
+    .header-menu.active .nav-link:nth-child(3) { animation-delay: 0.15s; }
+    .header-menu.active .nav-link:nth-child(4) { animation-delay: 0.2s; }
+    .header-menu.active .nav-link:nth-child(5) { animation-delay: 0.25s; }
+    .header-menu.active .nav-link:nth-child(6) { animation-delay: 0.3s; }
+</style>

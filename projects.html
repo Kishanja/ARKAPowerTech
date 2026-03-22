@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Our Projects - ARKA Power TECH | Solar Installations Across India</title>
+    <meta name="description" content="View ARKA Power TECH's completed solar projects including commercial rooftops, solar farms, EV charging stations, and residential installations across India.">
+    <meta name="keywords" content="solar projects, solar installations, solar farm, EV charging station, rooftop solar, ARKA Power TECH projects">
+    <meta name="author" content="ARKA Power TECH">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animation.css">
+    <style>
+/* ============================================
+   ARKA Power TECH - Projects Page Styles
+   Professional Color Combination & Design
+   Version: 2.0 | Complete & Optimized
+   ============================================ */
+
+/* ============================================
+   CSS Variables - Professional Color Scheme
+   ============================================ */
+
+:root {
+    /* Primary Colors - Solar Theme */
+    --solar-green: #2a9d8f;
+    --solar-green-dark: #1f7a6b;
+    --solar-green-light: #e8f5f0;
+    --sun-orange: #f4a261;
+    --sun-orange-dark: #e76f51;
+    --sun-gold: #e9c46a;
+    --deep-teal: #264653;
+    --deep-teal-dark: #1e3a3f;
+    
+    /* Neutral Colors */
+    --white: #ffffff;
+    --off-white: #fef9f0;
+    --light-gray: #f5f7f5;
+    --medium-gray: #e2e8e6;
+    --dark-gray: #5e7c70;
+    --text-dark: #1e3a2f;
+    --text-light: #6b8b7a;
+    
+    /* Accent Colors */
+    --accent-success: #2ecc71;
+    --accent-warning: #f39c12;
+    --accent-info: #3498db;
+    --accent-danger: #e74c3c;
+    
+    /* Shadows */
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.08);
+    --shadow-lg: 0 8px 30px rgba(0, 0, 0, 0.12);
+    --shadow-xl: 0 15px 40px rgba(0, 0, 0, 0.15);
+    --shadow-glow: 0 0 20px rgba(244, 162, 97, 0.3);
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, var(--solar-green), var(--sun-orange));
+    --gradient-dark: linear-gradient(135deg, var(--deep-teal), var(--solar-green-dark));
+    --gradient-sunset: linear-gradient(135deg, var(--sun-orange), var(--sun-gold));
+    --gradient-bg: linear-gradient(135deg, var(--off-white), var(--light-gray));
+    
+    /* Border Radius */
+    --radius-sm: 12px;
+    --radius-md: 20px;
+    --radius-lg: 28px;
+    --radius-xl: 40px;
+    --radius-full: 50%;
+    
+    /* Spacing */
+    --spacing-xs: 8px;
+    --spacing-sm: 16px;
+    --spacing-md: 24px;
+    --spacing-lg: 32px;
+    --spacing-xl: 48px;
+    --spacing-xxl: 64px;
+    
+    /* Transitions */
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s ease;
+    --transition-slow: 0.5s ease;
+    --transition-bounce: 0.3s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+}
+
+/* ============================================
+   Base Background & Layout
+   ============================================ */
+
+body {
+    background: var(--gradient-bg);
+    position: relative;
+    font-family: 'Inter', sans-serif;
+    color: var(--text-dark);
+    line-height: 1.5;
+    overflow-x: hidden;
+}
+
+/* Professional Solar Pattern Background */
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%23f4a261' opacity='0.03' d='M50,15 L55,30 L70,30 L60,40 L65,55 L50,45 L35,55 L40,40 L30,30 L45,30 L50,15Z'/%3E%3Ccircle cx='50' cy='50' r='8' fill='%232a9d8f' opacity='0.03'/%3E%3C/svg%3E");
+    background-repeat: repeat;
+    background-size: 60px;
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* Container */
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-md);
+    width: 100%;
+}
+
+/* ============================================
+   Page Banner
+   ============================================ */
+
+.page-banner {
+    background: linear-gradient(135deg, rgba(42, 157, 143, 0.92), rgba(38, 70, 83, 0.92)), 
+                url('https://images.pexels.com/photos/159397/solar-panel-array-power-sun-159397.jpeg?auto=compress&cs=tinysrgb&w=1600');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding: var(--spacing-xxl) 0;
+    text-align: center;
+    color: var(--white);
+    position: relative;
+}
+
+.page-banner::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: var(--gradient-primary);
+}
+
+.page-banner h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: var(--spacing-sm);
+    animation: fadeUp 0.6s ease;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.page-banner p {
+    font-size: 1.2rem;
+    opacity: 0.95;
+    animation: fadeUp 0.6s ease 0.1s forwards;
+    opacity: 0;
+    animation-fill-mode: forwards;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* ============================================
+   Filter Buttons
+   ============================================ */
+
+.projects-filter-section {
+    padding: var(--spacing-xl) 0 var(--spacing-md);
+    background: transparent;
+}
+
+.filter-buttons {
+    display: flex;
+    justify-content: center;
+    gap: var(--spacing-sm);
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: 12px 28px;
+    background: var(--white);
+    border: 2px solid var(--medium-gray);
+    border-radius: var(--radius-xl);
+    font-weight: 600;
+    cursor: pointer;
+    transition: all var(--transition-normal);
+    font-size: 0.9rem;
+    color: var(--text-dark);
+    box-shadow: var(--shadow-sm);
+    position: relative;
+    overflow: hidden;
+}
+
+.filter-btn::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    transform: translate(-50%, -50%);
+    transition: width 0.5s, height 0.5s;
+}
+
+.filter-btn:hover::before {
+    width: 200px;
+    height: 200px;
+}
+
+.filter-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--sun-orange);
+}
+
+.filter-btn.active {
+    background: var(--gradient-primary);
+    color: var(--white);
+    border-color: transparent;
+    box-shadow: var(--shadow-glow);
+}
+
+/* ============================================
+   Projects Grid
+   ============================================ */
+
+.projects-section {
+    padding: var(--spacing-xl) 0 var(--spacing-xxl);
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: var(--spacing-lg);
+}
+
+/* Project Cards */
+.project-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-bounce);
+    cursor: pointer;
+    position: relative;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-xl);
+}
+
+/* Project Image */
+.project-image {
+    position: relative;
+    overflow: hidden;
+    height: 260px;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--transition-slow);
+}
+
+.project-card:hover .project-image img {
+    transform: scale(1.08);
+}
+
+/* Image Overlay */
+.project-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+    padding: var(--spacing-md);
+    transform: translateY(100%);
+    transition: transform var(--transition-normal);
+}
+
+.project-card:hover .project-overlay {
+    transform: translateY(0);
+}
+
+.project-location {
+    color: var(--white);
+    font-size: 0.85rem;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 6px 12px;
+    border-radius: var(--radius-xl);
+    backdrop-filter: blur(5px);
+}
+
+.project-location i {
+    font-size: 0.8rem;
+}
+
+/* Project Info */
+.project-info {
+    padding: var(--spacing-md);
+}
+
+.project-info h3 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: var(--spacing-xs);
+    color: var(--deep-teal);
+    line-height: 1.3;
+}
+
+.project-info p {
+    color: var(--text-light);
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-bottom: var(--spacing-sm);
+}
+
+/* Project Stats */
+.project-stats {
+    display: flex;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-sm);
+    padding-bottom: var(--spacing-sm);
+    border-bottom: 1px solid var(--medium-gray);
+}
+
+.project-stats span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--solar-green);
+}
+
+.project-stats i {
+    font-size: 0.85rem;
+}
+
+/* Environmental Impact */
+.project-impact {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.85rem;
+    color: var(--sun-orange);
+    font-weight: 600;
+    background: rgba(244, 162, 97, 0.1);
+    padding: 6px 12px;
+    border-radius: var(--radius-xl);
+}
+
+.project-impact i {
+    font-size: 0.85rem;
+}
+
+/* ============================================
+   Impact Stats Section
+   ============================================ */
+
+.impact-stats {
+    background: var(--gradient-dark);
+    padding: var(--spacing-xxl) 0;
+    color: var(--white);
+    position: relative;
+    overflow: hidden;
+}
+
+.impact-stats::before {
+    content: '☀️';
+    position: absolute;
+    font-size: 20rem;
+    opacity: 0.05;
+    bottom: -80px;
+    right: -80px;
+    pointer-events: none;
+}
+
+.impact-stats::after {
+    content: '⚡';
+    position: absolute;
+    font-size: 15rem;
+    opacity: 0.05;
+    top: -60px;
+    left: -60px;
+    pointer-events: none;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-lg);
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.stat-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: var(--spacing-lg);
+    border-radius: var(--radius-md);
+    transition: all var(--transition-normal);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.stat-card:hover {
+    transform: translateY(-8px);
+    background: rgba(255, 255, 255, 0.15);
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.stat-card h3 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    background: var(--gradient-sunset);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    margin-bottom: var(--spacing-xs);
+}
+
+.stat-card p {
+    font-size: 0.9rem;
+    opacity: 0.9;
+    font-weight: 500;
+}
+
+/* ============================================
+   CTA Section
+   ============================================ */
+
+.cta {
+    background: var(--gradient-primary);
+    padding: var(--spacing-xxl) 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.cta::before {
+    content: '⚡';
+    position: absolute;
+    font-size: 12rem;
+    opacity: 0.1;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+}
+
+.cta-content {
+    position: relative;
+    z-index: 1;
+}
+
+.cta-content h2 {
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin-bottom: var(--spacing-sm);
+    color: var(--white);
+}
+
+.cta-content p {
+    font-size: 1.1rem;
+    margin-bottom: var(--spacing-lg);
+    opacity: 0.95;
+    color: var(--white);
+}
+
+/* Button Styles */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 32px;
+    border-radius: var(--radius-xl);
+    font-weight: 600;
+    transition: all var(--transition-normal);
+    cursor: pointer;
+    border: none;
+    font-size: 1rem;
+    text-decoration: none;
+}
+
+.btn-primary {
+    background: var(--white);
+    color: var(--solar-green);
+    box-shadow: var(--shadow-md);
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-xl);
+}
+
+.btn-large {
+    padding: 16px 44px;
+    font-size: 1.05rem;
+}
+
+/* ============================================
+   Animations
+   ============================================ */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Animation Classes */
+.animate-fade-up {
+    animation: fadeUp 0.6s ease forwards;
+}
+
+.animate-scale {
+    animation: scaleIn 0.5s ease forwards;
+}
+
+.animate-slide-right {
+    animation: slideInRight 0.6s ease forwards;
+}
+
+/* ============================================
+   Toast Message
+   ============================================ */
+
+.toast-message {
+    position: fixed;
+    bottom: var(--spacing-lg);
+    right: var(--spacing-lg);
+    background: var(--solar-green);
+    color: var(--white);
+    padding: 12px 24px;
+    border-radius: var(--radius-xl);
+    font-weight: 500;
+    z-index: 9999;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all var(--transition-normal);
+    box-shadow: var(--shadow-lg);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.toast-message.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.toast-message i {
+    font-size: 1.1rem;
+}
+
+/* ============================================
+   Responsive Design
+   ============================================ */
+
+/* Tablet */
+@media (max-width: 968px) {
+    .page-banner h1 {
+        font-size: 2.2rem;
+    }
+    
+    .page-banner p {
+        font-size: 1rem;
+    }
+    
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--spacing-md);
+    }
+    
+    .projects-grid {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: var(--spacing-md);
+    }
+    
+    .cta-content h2 {
+        font-size: 1.8rem;
+    }
+}
+
+/* Mobile Landscape */
+@media (max-width: 768px) {
+    .filter-btn {
+        padding: 8px 20px;
+        font-size: 0.8rem;
+    }
+    
+    .project-image {
+        height: 220px;
+    }
+    
+    .stat-card {
+        padding: var(--spacing-md);
+    }
+    
+    .stat-card h3 {
+        font-size: 1.8rem;
+    }
+    
+    .cta-content h2 {
+        font-size: 1.6rem;
+    }
+    
+    .btn-large {
+        padding: 12px 32px;
+        font-size: 0.95rem;
+    }
+    
+    .project-info h3 {
+        font-size: 1.1rem;
+    }
+}
+
+/* Mobile Portrait */
+@media (max-width: 480px) {
+    .container {
+        padding: 0 var(--spacing-sm);
+    }
+    
+    .page-banner {
+        padding: var(--spacing-xl) 0;
+    }
+    
+    .page-banner h1 {
+        font-size: 1.8rem;
+    }
+    
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-sm);
+    }
+    
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .project-stats {
+        flex-direction: column;
+        gap: var(--spacing-xs);
+    }
+    
+    .filter-buttons {
+        gap: var(--spacing-xs);
+    }
+    
+    .filter-btn {
+        padding: 6px 16px;
+        font-size: 0.75rem;
+    }
+    
+    .cta-content h2 {
+        font-size: 1.4rem;
+    }
+    
+    .cta-content p {
+        font-size: 0.95rem;
+    }
+    
+    .toast-message {
+        left: var(--spacing-sm);
+        right: var(--spacing-sm);
+        bottom: var(--spacing-sm);
+        text-align: center;
+        justify-content: center;
+    }
+}
+
+/* ============================================
+   Print Styles
+   ============================================ */
+
+@media print {
+    .filter-buttons,
+    .cta,
+    .toast-message,
+    .project-overlay {
+        display: none;
+    }
+    
+    .project-card {
+        break-inside: avoid;
+        page-break-inside: avoid;
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+    
+    .impact-stats {
+        background: #f5f5f5;
+        color: #333;
+    }
+}
+
+/* ============================================
+   Dark Mode Support (Optional)
+   ============================================ */
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --off-white: #1a2a24;
+        --light-gray: #1f2e28;
+        --medium-gray: #2d3e36;
+        --text-dark: #e2f0ea;
+        --text-light: #b8d9ce;
+    }
+    
+    body::before {
+        opacity: 0.05;
+    }
+    
+    .project-card {
+        background: #1f2e28;
+    }
+    
+    .filter-btn {
+        background: #1f2e28;
+        color: var(--text-dark);
+        border-color: #2d3e36;
+    }
+    
+    .filter-btn:hover {
+        background: #2d3e36;
+    }
+    
+    .filter-btn.active {
+        background: var(--gradient-primary);
+        color: white;
+    }
+}
+
+/* ============================================
+   Utility Classes
+   ============================================ */
+
+.text-center {
+    text-align: center;
+}
+
+.text-gradient {
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.section-padding {
+    padding: var(--spacing-xxl) 0;
+}
+
+.bg-light {
+    background: var(--light-gray);
+}
+
+.shadow-hover {
+    transition: box-shadow var(--transition-normal);
+}
+
+.shadow-hover:hover {
+    box-shadow: var(--shadow-lg);
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+/* ============================================
+   Section Header
+   ============================================ */
+
+.section-header {
+    text-align: center;
+    margin-bottom: var(--spacing-xl);
+}
+
+.section-tag {
+    display: inline-block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--sun-orange);
+    margin-bottom: var(--spacing-sm);
+    position: relative;
+}
+
+.section-tag::before,
+.section-tag::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    width: 30px;
+    height: 1px;
+    background: var(--sun-orange);
+}
+
+.section-tag::before {
+    left: -40px;
+}
+
+.section-tag::after {
+    right: -40px;
+}
+
+.section-header h2 {
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin-bottom: var(--spacing-sm);
+    color: var(--deep-teal);
+}
+
+.section-header p {
+    color: var(--text-light);
+    font-size: 1rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+    </style>
+</head>
+<body>
+
+    <!-- Header Include -->
+    <div id="header-placeholder"></div>
+    <script>fetch('header.html').then(r=>r.text()).then(d=>document.getElementById('header-placeholder').innerHTML=d);</script>
+
+    <!-- Page Banner -->
+    <section class="page-banner">
+        <div class="container">
+            <h1>Our Projects</h1>
+            <p>Showcasing our impact across India | 28.4 MW+ Installed Capacity </p>
+        </div>
+    </section>
+
+    <!-- Projects Filter -->
+    <section class="projects-filter-section">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="commercial">🏢 Commercial</button>
+                <button class="filter-btn" data-filter="industrial">🏭 Industrial</button>
+                <button class="filter-btn" data-filter="residential">🏠 Residential</button>
+                <button class="filter-btn" data-filter="ev">⚡ EV Charging</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section class="projects-section">
+        <div class="container">
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Project 1 - Commercial -->
+                <div class="project-card" data-category="commercial">
+                    <div class="project-image">
+                        <img src="https://images.pexels.com/photos/159397/solar-panel-array-power-sun-159397.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Jaipur IT Park Solar Rooftop">
+                        <div class="project-overlay">
+                            <span class="project-location"><i class="fas fa-map-marker-alt"></i> Jaipur, Rajasthan</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Jaipur IT Park — 5.2 MW Rooftop</h3>
+                        <p>One of Rajasthan's largest commercial rooftop installations, saving ₹1.2 Cr annually on electricity bills.</p>
+                        <div class="project-stats">
+                            <span><i class="fas fa-chart-line"></i> 5.2 MW Capacity</span>
+                            <span><i class="fas fa-calendar"></i> Completed 2024</span>
+                        </div>
+                        <div class="project-impact">
+                            <i class="fas fa-leaf"></i> 8,500 tons CO₂ saved/year
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 - Industrial -->
+                <div class="project-card" data-category="industrial">
+                    <div class="project-image">
+                        <img src="https://images.pexels.com/photos/440731/pexels-photo-440731.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Bikaner Solar Farm">
+                        <div class="project-overlay">
+                            <span class="project-location"><i class="fas fa-map-marker-alt"></i> Bikaner, Rajasthan</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Bikaner Solar Farm — 12 MW</h3>
+                        <p>Ground-mounted solar plant powering 8,000+ rural households with clean, sustainable energy.</p>
+                        <div class="project-stats">
+                            <span><i class="fas fa-chart-line"></i> 12 MW Capacity</span>
+                            <span><i class="fas fa-calendar"></i> Completed 2023</span>
+                        </div>
+                        <div class="project-impact">
+                            <i class="fas fa-leaf"></i> 15,000 tons CO₂ saved/year
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 - EV Charging -->
+                <div class="project-card" data-category="ev">
+                    <div class="project-image">
+                        <img src="https://images.pexels.com/photos/8388324/pexels-photo-8388324.jpeg?auto=compress&cs=tinysrgb&w=800" alt="EV Charging Hub">
+                        <div class="project-overlay">
+                            <span class="project-location"><i class="fas fa-map-marker-alt"></i> Jaipur, Rajasthan</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>EV Charging Hub — Jaipur Metro</h3>
+                        <p>30 fast-charging stations serving 1,200+ EVs daily with 2.5 MW total capacity.</p>
+                        <div class="project-stats">
+                            <span><i class="fas fa-charging-station"></i> 30 Chargers</span>
+                            <span><i class="fas fa-car"></i> 1,200+ EVs/day</span>
+                        </div>
+                        <div class="project-impact">
+                            <i class="fas fa-leaf"></i> 2,100 tons CO₂ saved/year
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 - Residential -->
+                <div class="project-card" data-category="residential">
+                    <div class="project-image">
+                        <img src="https://images.pexels.com/photos/1058945/pexels-photo-1058945.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Residential Colony Solar">
+                        <div class="project-overlay">
+                            <span class="project-location"><i class="fas fa-map-marker-alt"></i> Udaipur, Rajasthan</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Residential Colony — Udaipur</h3>
+                        <p>150+ homes powered with 3kW rooftop systems under government subsidy scheme.</p>
+                        <div class="project-stats">
+                            <span><i class="fas fa-home"></i> 450 kW Total</span>
+                            <span><i class="fas fa-rupee-sign"></i> 60% Savings</span>
+                        </div>
+                        <div class="project-impact">
+                            <i class="fas fa-leaf"></i> 650 tons CO₂ saved/year
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 - Commercial -->
+                <div class="project-card" data-category="commercial">
+                    <div class="project-image">
+                        <img src="https://images.pexels.com/photos/433308/pexels-photo-433308.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Textile Factory Solar">
+                        <div class="project-overlay">
+                            <span class="project-location"><i class="fas fa-map-marker-alt"></i> Bhilwara, Rajasthan</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Bhilwara Textile Factory — 3.5 MW</h3>
+                        <p>Industrial rooftop installation helping a textile manufacturer reduce energy costs by 65%.</p>
+                        <div class="project-stats">
+                            <span><i class="fas fa-chart-line"></i> 3.5 MW Capacity</span>
+                            <span><i class="fas fa-calendar"></i> Completed 2024</span>
+                        </div>
+                        <div class="project-impact">
+                            <i class="fas fa-leaf"></i> 5,200 tons CO₂ saved/year
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 - EV Charging -->
+                <div class="project-card" data-category="ev">
+                    <div class="project-image">
+                        <img src="https://images.pexels.com/photos/128867/pexels-photo-128867.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Highway EV Charging">
+                        <div class="project-overlay">
+                            <span class="project-location"><i class="fas fa-map-marker-alt"></i> Ajmer, Rajasthan</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Ajmer Highway EV Corridor</h3>
+                        <p>8 fast-charging stations along Jaipur-Ajmer highway for seamless EV travel.</p>
+                        <div class="project-stats">
+                            <span><i class="fas fa-charging-station"></i> 8 Stations</span>
+                            <span><i class="fas fa-road"></i> 150 km Corridor</span>
+                        </div>
+                        <div class="project-impact">
+                            <i class="fas fa-leaf"></i> 1,800 tons CO₂ saved/year
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Stats -->
+    <section class="impact-stats">
+        <div class="container">
+            <div class="section-header text-center" style="color: white; margin-bottom: 50px;">
+                <span class="section-tag" style="color: var(--sun-orange);">Our Impact</span>
+                <h2 style="color: white;">Making a <span style="color: var(--sun-orange);">Difference</span></h2>
+                <p style="color: rgba(255,255,255,0.8);">Real numbers, real change</p>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card animate-scale">
+                    <h3 class="counter" data-target="28.4">28.4 MW+</h3>
+                    <p>Total Installed Capacity</p>
+                </div>
+                <div class="stat-card animate-scale" data-delay="0.1">
+                    <h3 class="counter" data-target="23000">23,000+ Tons</h3>
+                    <p>CO₂ Saved Annually</p>
+                </div>
+                <div class="stat-card animate-scale" data-delay="0.2">
+                    <h3 class="counter" data-target="1200">1,200+</h3>
+                    <p>Happy Families & Businesses</p>
+                </div>
+                <div class="stat-card animate-scale" data-delay="0.3">
+                    <h3 class="counter" data-target="15">₹15 Cr+</h3>
+                    <p>Annual Savings for Clients</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Start Your Solar Journey?</h2>
+                <p>Join our growing list of 1,200+ satisfied clients.</p>
+                <a href="contact.html" class="btn btn-primary btn-large">Get Free Quote <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Include -->
+    <div id="ft"></div>
+    <script>fetch('footer.html').then(r=>r.text()).then(d=>document.getElementById('ft').innerHTML=d);</script>
+
+    <script src="js/script.js"></script>
+    <script src="js/slider.js"></script>
+    <script src="js/form.js"></script> 
+</body>
+</html>

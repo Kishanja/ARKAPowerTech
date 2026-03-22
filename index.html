@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>ARKA Power TECH - Premium Solar Energy Solutions</title>
+    <meta name="description" content="ARKA Power TECH provides premium solar panel installation, EV charging solutions, and renewable energy services in India. Save up to 70% on electricity bills.">
+    <meta name="keywords" content="solar panels, solar energy, EV charging, solar installation, renewable energy, ARKA Power TECH">
+    <meta name="author" content="ARKA Power TECH">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='45' fill='%232a9d8f'/><path fill='%23f4a261' d='M50,25 L60,45 L80,45 L65,58 L70,78 L50,65 L30,78 L35,58 L20,45 L40,45 Z'/></svg>">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800;14..32,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animation.css">
+    <style>
+        /* ============================================
+           Premium Home Page Styles
+           World-Class Design | Smooth Animations
+           ============================================ */
+        
+        /* Hero Slider Premium */
+        .hero-slider-section {
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(135deg, #f0f9f5 0%, #ffffff 100%);
+        }
+        
+        .hero-slider {
+            width: 100%;
+            height: 650px;
+            position: relative;
+        }
+        
+        .hero-slide {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+        
+        .hero-slide::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0.3) 100%);
+            z-index: 1;
+        }
+        
+        .hero-slide-content {
+            position: relative;
+            z-index: 2;
+            max-width: 650px;
+            padding: 0 24px;
+            color: white;
+            animation: fadeInUp 0.8s ease;
+        }
+        
+        .hero-slide-content .slide-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #f4a261, #e76f51);
+            padding: 8px 20px;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            backdrop-filter: blur(5px);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+        
+        .hero-slide-content h2 {
+            font-size: 3.2rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            line-height: 1.2;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+        
+        .hero-slide-content p {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            opacity: 0.95;
+            line-height: 1.6;
+        }
+        
+        .slide-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background: linear-gradient(135deg, #2a9d8f, #f4a261);
+            color: white;
+            padding: 14px 32px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        
+        .slide-btn:hover {
+            transform: translateX(8px);
+            box-shadow: 0 8px 25px rgba(244, 162, 97, 0.4);
+        }
+        
+        /* Swiper Navigation Premium */
+        .swiper-button-next,
+        .swiper-button-prev {
+            color: white;
+            background: rgba(0,0,0,0.4);
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(5px);
+        }
+        
+        .swiper-button-next:hover,
+        .swiper-button-prev:hover {
+            background: linear-gradient(135deg, #2a9d8f, #f4a261);
+            color: white;
+            transform: scale(1.05);
+        }
+        
+        .swiper-button-next::after,
+        .swiper-button-prev::after {
+            font-size: 1.3rem;
+            font-weight: bold;
+        }
+        
+        .swiper-pagination-bullet {
+            width: 12px;
+            height: 12px;
+            background: white;
+            opacity: 0.6;
+            transition: all 0.3s ease;
+        }
+        
+        .swiper-pagination-bullet-active {
+            background: #f4a261;
+            opacity: 1;
+            width: 28px;
+            border-radius: 6px;
+        }
+        
+        /* Featured Projects Premium */
+        .featured-projects {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #fef9f0, #ffffff);
+        }
+        
+        .featured-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 35px;
+            margin-top: 50px;
+        }
+        
+        .featured-card {
+            background: white;
+            border-radius: 28px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            transition: all 0.4s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+            cursor: pointer;
+            position: relative;
+        }
+        
+        .featured-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #2a9d8f, #f4a261);
+            transform: scaleX(0);
+            transition: transform 0.4s ease;
+        }
+        
+        .featured-card:hover::before {
+            transform: scaleX(1);
+        }
+        
+        .featured-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+        }
+        
+        .featured-img {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+        
+        .featured-card:hover .featured-img {
+            transform: scale(1.05);
+        }
+        
+        .featured-info {
+            padding: 24px;
+        }
+        
+        .featured-info h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            color: #264653;
+            font-weight: 700;
+        }
+        
+        .featured-info p {
+            color: #5e7c70;
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+        
+        .featured-link {
+            color: #2a9d8f;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s ease;
+        }
+        
+        .featured-link:hover {
+            gap: 12px;
+            color: #f4a261;
+        }
+        
+        /* Stats Section Premium */
+        .partner-stats {
+            background: linear-gradient(135deg, #264653, #2a9d8f);
+            padding: 70px 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .partner-stats::before {
+            content: '☀️';
+            position: absolute;
+            font-size: 15rem;
+            opacity: 0.05;
+            bottom: -50px;
+            right: -50px;
+        }
+        
+        .stats-grid-large {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 35px;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .stat-card-large {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            padding: 35px 20px;
+            border-radius: 28px;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+        
+        .stat-card-large:hover {
+            transform: translateY(-8px);
+            background: rgba(255,255,255,0.15);
+            border-color: #f4a261;
+        }
+        
+        .stat-card-large h3 {
+            font-size: 2.8rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #fff, #f4a261);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 12px;
+        }
+        
+        .stat-card-large p {
+            font-size: 1rem;
+            opacity: 0.9;
+            font-weight: 500;
+        }
+        
+        /* CTA Section Premium */
+        .cta {
+            background: linear-gradient(135deg, #2a9d8f, #f4a261);
+            padding: 80px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .cta::before {
+            content: '⚡';
+            position: absolute;
+            font-size: 12rem;
+            opacity: 0.1;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+        
+        .cta::after {
+            content: '☀️';
+            position: absolute;
+            font-size: 8rem;
+            opacity: 0.1;
+            bottom: 20px;
+            right: 20px;
+        }
+        
+        .cta-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .cta-content h2 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            color: white;
+        }
+        
+        .cta-content p {
+            font-size: 1.1rem;
+            margin-bottom: 35px;
+            opacity: 0.95;
+            color: white;
+        }
+        
+        .btn-large {
+            padding: 16px 44px;
+            font-size: 1.05rem;
+            background: white;
+            color: #2a9d8f;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .btn-large:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            background: white;
+            color: #f4a261;
+        }
+        
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* Responsive */
+        @media (max-width: 968px) {
+            .hero-slider {
+                height: 550px;
+            }
+            
+            .hero-slide-content h2 {
+                font-size: 2.2rem;
+            }
+            
+            .hero-slide-content p {
+                font-size: 1rem;
+            }
+            
+            .stats-grid-large {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 20px;
+            }
+            
+            .stat-card-large h3 {
+                font-size: 2rem;
+            }
+            
+            .cta-content h2 {
+                font-size: 1.8rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .hero-slider {
+                height: 500px;
+            }
+            
+            .hero-slide-content h2 {
+                font-size: 1.8rem;
+            }
+            
+            .hero-slide-content {
+                text-align: center;
+                padding: 0 20px;
+            }
+            
+            .swiper-button-next,
+            .swiper-button-prev {
+                width: 40px;
+                height: 40px;
+            }
+            
+            .featured-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .stats-grid-large {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero-slider {
+                height: 450px;
+            }
+            
+            .hero-slide-content h2 {
+                font-size: 1.5rem;
+            }
+            
+            .hero-slide-content p {
+                font-size: 0.85rem;
+            }
+            
+            .slide-btn {
+                padding: 10px 24px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Include -->
+    <div id="header-placeholder"></div>
+    <script>fetch('header.html').then(r=>r.text()).then(d=>document.getElementById('header-placeholder').innerHTML=d);</script>
+
+    <!-- Hero Slider Section with 6 Slides -->
+    <section class="hero-slider-section">
+        <div class="swiper hero-slider">
+            <div class="swiper-wrapper">
+                <!-- Slide 1 - Solar Installation -->
+                <div class="swiper-slide">
+                    <div class="hero-slide" style="background-image: linear-gradient(135deg, rgba(0,0,0,0.5), rgba(0,0,0,0.3)), url('https://images.pexels.com/photos/414837/pexels-photo-414837.jpeg?auto=compress&cs=tinysrgb&w=1600');">
+                        <div class="container">
+                            <div class="hero-slide-content">
+                                <span class="slide-badge"><i class="fas fa-solar-panel"></i> Save Up to 70%</span>
+                                <h2>Premium Solar Panel Installation</h2>
+                                <p>Residential, commercial & industrial rooftop systems with 25-year performance warranty. Start saving from day one!</p>
+                                <a href="services.html" class="slide-btn">Explore Solar Solutions <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Slide 2 - EV Charging -->
+                <div class="swiper-slide">
+                    <div class="hero-slide" style="background-image: linear-gradient(135deg, rgba(0,0,0,0.5), rgba(0,0,0,0.3)), url('https://images.pexels.com/photos/8388324/pexels-photo-8388324.jpeg?auto=compress&cs=tinysrgb&w=1600');">
+                        <div class="container">
+                            <div class="hero-slide-content">
+                                <span class="slide-badge"><i class="fas fa-charging-station"></i> Future Ready</span>
+                                <h2>EV Charging Solutions</h2>
+                                <p>Fast chargers for homes, offices, and public stations. Complete installation and maintenance support for EV infrastructure.</p>
+                                <a href="services.html#ev-charging" class="slide-btn">Explore EV Solutions <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Slide 3 - Franchise Opportunity -->
+                <div class="swiper-slide">
+                    <div class="hero-slide" style="background-image: linear-gradient(135deg, rgba(0,0,0,0.5), rgba(0,0,0,0.3)), url('https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1600');">
+                        <div class="container">
+                            <div class="hero-slide-content">
+                                <span class="slide-badge"><i class="fas fa-handshake"></i> Grow With Us</span>
+                                <h2>Franchise Opportunities</h2>
+                                <p>Join India's fastest growing solar network. 60+ partners across 18+ states. High margins, complete support, and exclusive territory rights.</p>
+                                <a href="franchise.html" class="slide-btn">Become a Partner <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Slide 4 - Subsidy Assistance -->
+                <div class="swiper-slide">
+                    <div class="hero-slide" style="background-image: linear-gradient(135deg, rgba(0,0,0,0.5), rgba(0,0,0,0.3)), url('https://images.pexels.com/photos/1058945/pexels-photo-1058945.jpeg?auto=compress&cs=tinysrgb&w=1600');">
+                        <div class="container">
+                            <div class="hero-slide-content">
+                                <span class="slide-badge"><i class="fas fa-rupee-sign"></i> Government Support</span>
+                                <h2>Subsidy Assistance Available</h2>
+                                <p>Get up to 40% subsidy on solar installations. Complete documentation support and guidance through government schemes.</p>
+                                <a href="services.html#subsidy" class="slide-btn">Claim Your Subsidy <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Slide 5 - Commercial Solutions -->
+                <div class="swiper-slide">
+                    <div class="hero-slide" style="background-image: linear-gradient(135deg, rgba(0,0,0,0.5), rgba(0,0,0,0.3)), url('https://images.pexels.com/photos/433308/pexels-photo-433308.jpeg?auto=compress&cs=tinysrgb&w=1600');">
+                        <div class="container">
+                            <div class="hero-slide-content">
+                                <span class="slide-badge"><i class="fas fa-building"></i> Commercial Excellence</span>
+                                <h2>Industrial & Commercial Solar</h2>
+                                <p>Large-scale solar solutions for factories, offices, and industries. Reduce operational costs by up to 60% with our custom solutions.</p>
+                                <a href="services.html" class="slide-btn">View Commercial Solutions <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            <!-- Slide 6 - Maintenance & Support -->
+<div class="swiper-slide">
+    <div class="hero-slide" style="background-image: linear-gradient(135deg, rgba(0,0,0,0.5), rgba(0,0,0,0.3)), url('src/6.jpg');">
+        <div class="container">
+            <div class="hero-slide-content">
+                <span class="slide-badge"><i class="fas fa-tools"></i> 24/7 Support</span>
+                <h2>Complete Maintenance & Support</h2>
+                <p>Round-the-clock monitoring, cleaning services, inverter repairs, and annual maintenance contracts for peace of mind.</p>
+                <a href="services.html#maintenance" class="slide-btn">Learn About Support <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </div>
+</div>
+            <!-- Navigation Arrows -->
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            
+            <!-- Pagination Dots -->
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+
+    <!-- Services Preview Section -->
+    <section class="services-preview section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Our Services</span>
+                <h2>Comprehensive <span class="gradient-text">Solar Solutions</span></h2>
+                <p>Tailored renewable energy solutions for every need</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card animate-scale" onclick="window.location.href='services.html'">
+                    <div class="service-icon">
+                        <i class="fas fa-solar-panel"></i>
+                    </div>
+                    <h3>Solar Panel Installation</h3>
+                    <p>Residential, commercial & industrial rooftop systems with 25-year warranty.</p>
+                    <a href="services.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card animate-scale" data-delay="0.1" onclick="window.location.href='services.html#ev-charging'">
+                    <div class="service-icon">
+                        <i class="fas fa-charging-station"></i>
+                    </div>
+                    <h3>EV Charging Solutions</h3>
+                    <p>Fast chargers for homes, offices, and public stations. Future-ready infrastructure.</p>
+                    <a href="services.html#ev-charging" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card animate-scale" data-delay="0.2" onclick="window.location.href='services.html#maintenance'">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Maintenance & Support</h3>
+                    <p>24/7 monitoring, cleaning, inverter servicing, and AMC contracts.</p>
+                    <a href="services.html#maintenance" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card animate-scale" data-delay="0.3" onclick="window.location.href='services.html#subsidy'">
+                    <div class="service-icon">
+                        <i class="fas fa-hand-holding-usd"></i>
+                    </div>
+                    <h3>Subsidy Assistance</h3>
+                    <p>Complete support for MNRE & state subsidies. Reduce investment up to 40%.</p>
+                    <a href="services.html#subsidy" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="featured-projects">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Our Work</span>
+                <h2>Featured <span class="gradient-text">Projects</span></h2>
+                <p>Real impact across India</p>
+            </div>
+            <div class="featured-grid">
+                <div class="featured-card" onclick="window.location.href='projects.html'">
+                    <img class="featured-img" src="https://images.pexels.com/photos/159397/solar-panel-array-power-sun-159397.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Solar Rooftop Project">
+                    <div class="featured-info">
+                        <h3>Jaipur IT Park — 5.2 MW</h3>
+                        <p>One of Rajasthan's largest commercial rooftop installations saving ₹1.2 Cr annually</p>
+                        <span class="featured-link">View Project <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+                <div class="featured-card" onclick="window.location.href='projects.html'">
+                    <img class="featured-img" src="https://images.pexels.com/photos/440731/pexels-photo-440731.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Solar Farm">
+                    <div class="featured-info">
+                        <h3>Bikaner Solar Farm — 12 MW</h3>
+                        <p>Powering 8,000+ rural households with clean, sustainable energy</p>
+                        <span class="featured-link">View Project <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+                <div class="featured-card" onclick="window.location.href='projects.html'">
+                    <img class="featured-img" src="https://images.pexels.com/photos/8388324/pexels-photo-8388324.jpeg?auto=compress&cs=tinysrgb&w=800" alt="EV Charging Hub">
+                    <div class="featured-info">
+                        <h3>EV Charging Hub — Jaipur Metro</h3>
+                        <p>30 fast-charging stations serving 1,200+ EVs daily with 2.5 MW capacity</p>
+                        <span class="featured-link">View Project <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Why Choose Us</span>
+                <h2>Why ARKA <span class="gradient-text">Power TECH</span></h2>
+                <p>Setting new standards in solar energy solutions</p>
+            </div>
+            <div class="why-grid">
+                <div class="why-card animate-fade-up">
+                    <i class="fas fa-wallet"></i>
+                    <h3>Low Cost Installation</h3>
+                    <p>Best pricing with EMI & subsidy options</p>
+                </div>
+                <div class="why-card animate-fade-up" data-delay="0.1">
+                    <i class="fas fa-gem"></i>
+                    <h3>Premium Products</h3>
+                    <p>Tier-1 panels, 25-year performance warranty</p>
+                </div>
+                <div class="why-card animate-fade-up" data-delay="0.2">
+                    <i class="fas fa-leaf"></i>
+                    <h3>Eco-Friendly Energy</h3>
+                    <p>Reduce carbon footprint significantly</p>
+                </div>
+                <div class="why-card animate-fade-up" data-delay="0.3">
+                    <i class="fas fa-user-graduate"></i>
+                    <h3>Expert Certified Team</h3>
+                    <p>NISE certified engineers & technicians</p>
+                </div>
+                <div class="why-card animate-fade-up" data-delay="0.4">
+                    <i class="fas fa-concierge-bell"></i>
+                    <h3>Hassle-Free Service</h3>
+                    <p>End-to-end support from design to maintenance</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Counter Section -->
+    <section class="partner-stats">
+        <div class="container">
+            <div class="stats-grid-large">
+                <div class="stat-card-large animate-scale">
+                    <h3 class="counter-number" data-target="500">500+</h3>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="stat-card-large animate-scale" data-delay="0.1">
+                    <h3 class="counter-number" data-target="28.4">28.4 MW</h3>
+                    <p>Installed Capacity</p>
+                </div>
+                <div class="stat-card-large animate-scale" data-delay="0.2">
+                    <h3 class="counter-number" data-target="1200">1200+</h3>
+                    <p>Happy Clients</p>
+                </div>
+                <div class="stat-card-large animate-scale" data-delay="0.3">
+                    <h3 class="counter-number" data-target="23000">23k+</h3>
+                    <p>Tons CO₂ Saved/Year</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Switch to Solar Energy?</h2>
+                <p>Join the green energy revolution and start saving on your electricity bills today.</p>
+                <a href="contact.html" class="btn-primary btn-large">Get Free Consultation <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Include -->
+    <div id="ft"></div>
+    <script>fetch('footer.html').then(r=>r.text()).then(d=>document.getElementById('ft').innerHTML=d);</script>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/slider.js"></script>
+    <script src="js/form.js"></script>
+    
+    <script>
+        // Initialize Hero Slider
+        const heroSlider = new Swiper('.hero-slider', {
+            loop: true,
+            autoplay: {
+                delay: 5000,
+                disableOnInteraction: false,
+            },
+            effect: 'slide',
+            speed: 800,
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+                dynamicBullets: true,
+            },
+            on: {
+                init: function() {
+                    console.log('Hero slider initialized with 6 slides');
+                }
+            }
+        });
+        
+        // Make slides clickable
+        document.querySelectorAll('.hero-slide').forEach((slide, index) => {
+            slide.addEventListener('click', function(e) {
+                if (e.target.closest('.slide-btn')) return;
+                const link = this.querySelector('.slide-btn');
+                if (link) {
+                    window.location.href = link.getAttribute('href');
+                }
+            });
+        });
+        
+        // Counter Animation
+        function animateCounters() {
+            const counters = document.querySelectorAll('.counter-number');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const counter = entry.target;
+                        const target = parseFloat(counter.getAttribute('data-target'));
+                        const suffix = counter.innerText.replace(/[0-9.]/g, '');
+                        let current = 0;
+                        const increment = target / 50;
+                        const timer = setInterval(() => {
+                            current += increment;
+                            if (current >= target) {
+                                counter.innerText = target + suffix;
+                                clearInterval(timer);
+                            } else {
+                                counter.innerText = Math.floor(current) + suffix;
+                            }
+                        }, 30);
+                        observer.unobserve(counter);
+                    }
+                });
+            }, { threshold: 0.5 });
+            counters.forEach(counter => observer.observe(counter));
+        }
+        
+        document.addEventListener('DOMContentLoaded', animateCounters);
+    </script>
+</body>
+</html>
